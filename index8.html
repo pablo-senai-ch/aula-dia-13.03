@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alterar cor do texto</title>
+</head>
+<body>
+    <h2 id="meuTexto">Este é o texto que vai mudar de cor</h2>
+
+    <button id="btnVermelho">Vermelho</button>
+    <button id="btnAzul">Azul</button>
+
+    <script>
+        
+const texto = document.getElementById('meuTexto');
+const btnVermelho = document.getElementById('btnVermelho');
+const btnAzul = document.getElementById('btnAzul');
+
+
+btnVermelho.addEventListener('click', () => {
+    texto.style.color = 'red';
+});
+
+btnAzul.addEventListener('click', () => {
+    texto.style.color = 'blue';
+});
+    </script>
+</body>
+</html>

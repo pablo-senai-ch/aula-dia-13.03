@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h2>aparecer/desaparecer</h2>
+  <input type="text" id="aparecer" placeholder="insira o texto">
+  <button id="botao">Mostrar / Esconder</button>
+  <p id="resultado"></p>
+<script>
+    const btn = document.getElementById('botao');
+    const input = document.getElementById('aparecer');
+    const resultado = document.getElementById('resultado');
+
+btn.addEventListener('click', () => {
+
+    if (resultado.textContent !== '') {
+        resultado.textContent = '';
+    } else {
+    
+        resultado.textContent = input.value;
+    }
+});
+</script>
+</body>
+</html>

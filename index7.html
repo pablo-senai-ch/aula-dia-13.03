@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador de Cliques</title>
+</head>
+<body>
+    <h2>Contador de Cliques</h2>
+    <button id="btnClique">Clique aqui</button>
+    <p id="contador">Cliques: 0</p>
+
+    <script>
+        
+const botao = document.getElementById('btnClique');
+const contador = document.getElementById('contador');
+
+let cliques = 0;
+botao.addEventListener('click', () => {
+    cliques++; 
+    contador.textContent = `Cliques: ${cliques}`; 
+});
+    </script>
+</body>
+</html>

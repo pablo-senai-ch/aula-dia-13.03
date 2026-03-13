@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>digite dois numeros</h2>
+    <input type="number" id="numero1" placeholder="digite o primeiro numero">
+    <input type="number" id="numero2" placeholder="digite o segundo numero">
+
+    <button onclick="mostrarMult()">clique aqui</button>
+<p id="resultado"></p>
+
+<script>
+    function mostrarMult(){
+        var n1 = Number(document.getElementById('numero1').value);
+        var n2 = Number(document.getElementById('numero2').value);
+
+        var mult = n1 * n2;
+        document.getElementById("resultado").innerText =  "o resultado da multiplicação é " + mult
+    }
+</script>
+</body>
+</html>

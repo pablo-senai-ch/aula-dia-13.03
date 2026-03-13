@@ -1,0 +1,192 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="botao">clique aqui</button>
+
+    <script>
+        var botao = document.getElementById('botao');
+        botao.addEventListener("click", function(){
+    alert("Olá, seja bem vindo!");
+        });
+    </script>
+
+</body>
+</html> -->
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>difine seu nome</h2>
+
+    <input type="text" id="nome" placeholder="digite seu nome">
+    <button onclick="mostrarNome()">clique aqui</button>
+
+    <p id="resultado"></p>
+    <script>
+        function mostrarNome(){
+            var nome = document.getElementById("nome").value;
+            document.getElementById("resultado").innerText = "olá,"+ nome + "!"
+
+        }
+    </script>
+
+    
+</body>
+</html> -->
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>somar os numeros</h2>
+    <input type="number" id="soma" placeholder="coloque o primeiro numero">
+    <input type="number" id="soma2" placeholder="coloque o segundo numero">
+
+    <button onclick="mostrarSoma()">clique aqui</button>
+    <p id="resultado"></p>
+    <script>
+        function mostrarSoma(){
+
+      
+        var numero1 = document.getElementById('soma')
+        var numero2 = document.getElementById('soma2')
+
+    var soma = soma + soma2;
+       document.getElementById("resultado").innerText = "o resultado da soma é " + soma;  
+    }
+    </script>
+    
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>digite seu nome</h2>
+    <input type="number" id="idade" placeholder="digite sua idade aqui">
+
+    <button onclick="mostrarIdade">clique aqui</button>
+    <p id="resultado"></p>
+    <script>
+        function mostrarIdade(){
+            var idade = document.getElementById('idade')
+            document.getElementById("resultado").innerText = "a sua idade é: " + idade
+        }
+
+    </script>
+</body>
+</html> -->
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>coloque os numeros e escolha a operação desejada</h2>
+
+    <input type="number" id="numero1" placeholder="coloque o primeiro numero">
+    <input type="number" id="numero2" placeholder="coloque o segundo numero">
+    <button onclick="Somar()"></button>
+    <button onclick="Subtrair()"></button>
+    <button onclick="Multiplicar()"></button>
+    <button onclick="Dividir()"></button>
+
+    <p id="resultado"></p>
+    <script>
+        function Somar(){
+            var n1 = Number(document.getElementById('numero1').value)
+            var n2 = Number(document.getElementById('numero1').value)
+
+            var soma = n1 + n2;
+
+            document.getElementById("resultado").innerText = "o resultado da operação escolhida é " + soma;
+
+        }
+           function Subtrair(){
+            var n1 = Number(document.getElementById('numero1').value)
+            var n2 = Number(document.getElementById('numero1').value)
+
+            var diminuir = n1 - n2;
+
+            document.getElementById("resultado").innerText = "o resultado da operação escolhida é " + diminuir;
+
+        }
+           function Multiplicar(){
+            var n1 = Number(document.getElementById('numero1').value)
+            var n2 = Number(document.getElementById('numero1').value)
+
+            var vezes = n1 * n2;
+
+            document.getElementById("resultado").innerText = "o resultado da operação escolhida é " + vezes;
+
+        }
+           function Dividir(){
+            var n1 = Number(document.getElementById('numero1').value)
+            var n2 = Number(document.getElementById('numero1').value)
+
+            var dividir = n1 / n2;
+
+            document.getElementById("resultado").innerText = "o resultado da operação escolhida é " + dividir;
+
+        }
+    </script>
+</body>
+</html> -->
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h2>aparecer/desaparecer</h2>
+  <input type="text" id="aparecer" placeholder="insira o texto">
+  <button id="botao">Mostrar / Esconder</button>
+  <p id="resultado"></p>
+<script>
+    const btn = document.getElementById('botao');
+    const input = document.getElementById('aparecer');
+    const resultado = document.getElementById('resultado');
+
+btn.addEventListener('click', () => {
+
+    if (resultado.textContent !== '') {
+        resultado.textContent = '';
+    } else {
+    
+        resultado.textContent = input.value;
+    }
+});
+</script>
+</body>
+</html> -->
+
